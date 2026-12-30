@@ -511,6 +511,272 @@
     }
     section { margin-bottom: 20px; }
   }
+
+  .diagram-box > svg.diagram-mobile { display: none; }
+
+  /* Mobile optimization (v1.2): screen only, up to 768px */
+  @media screen and (max-width: 768px) {
+    html {
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+      scroll-padding-top: 112px;
+    }
+    body {
+      font-size: clamp(16px, 15.5px + 0.15vw, 16.5px);
+      line-height: 1.65;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+    .topbar {
+      background: var(--navy);
+      position: sticky;
+      top: 0;
+    }
+    .topbar-inner {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 2px 8px;
+      padding: 6px 12px 0;
+    }
+    .brand { display: none; }
+    .controls {
+      grid-column: 1 / -1;
+      grid-row: 1;
+      width: 100%;
+      min-width: 0;
+      display: flex;
+      gap: 8px;
+    }
+    .lang-switcher {
+      flex: 1 1 auto;
+      gap: 2px;
+      padding: 2px;
+    }
+    .lang-btn {
+      flex: 1 1 0;
+      min-width: 44px;
+      min-height: 44px;
+      padding: 6px 10px;
+      font-size: 15px;
+      line-height: 1.2;
+      touch-action: manipulation;
+    }
+    .print-btn {
+      flex: 0 0 auto;
+      min-width: 44px;
+      min-height: 44px;
+      align-self: center;
+      padding: 6px 12px;
+      font-size: 14px;
+      line-height: 1.2;
+      white-space: nowrap;
+      touch-action: manipulation;
+    }
+    .nav-links {
+      grid-column: 1 / -1;
+      grid-row: 2;
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 4px;
+      width: 100%;
+      min-width: 0;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      font-size: 14px;
+    }
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-links a {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 44px;
+      min-height: 42px;
+      padding: 4px 9px;
+      white-space: nowrap;
+      line-height: 1.2;
+      touch-action: manipulation;
+    }
+
+    .hero { padding: 28px 16px 26px; }
+    .hero-badge {
+      max-width: 100%;
+      border-radius: 12px;
+      font-size: 13px;
+      line-height: 1.45;
+      margin-bottom: 12px;
+      letter-spacing: 0;
+    }
+    .hero h1 {
+      font-size: clamp(25px, 6.5vw, 34px);
+      line-height: 1.32;
+      letter-spacing: -0.025em;
+      margin-bottom: 12px;
+    }
+    .hero-sub {
+      font-size: 16px;
+      line-height: 1.65;
+      margin-bottom: 18px;
+    }
+    .hero-meta {
+      flex-direction: column;
+      gap: 6px;
+      font-size: 14px;
+      line-height: 1.5;
+      padding-top: 14px;
+    }
+
+    .container { padding: 24px 16px 40px; width: 100%; }
+    section { margin-bottom: 30px; min-width: 0; }
+    .sec-header {
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+    }
+    .sec-num { flex: 0 0 auto; font-size: 13px; line-height: 1.5; }
+    .sec-header h2 {
+      min-width: 0;
+      font-size: clamp(21px, 5.5vw, 25px);
+      line-height: 1.35;
+    }
+    h3 { font-size: clamp(17px, 4.5vw, 19px); line-height: 1.4; }
+    p, li { line-height: 1.68; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+
+    .grid-4, .grid-3, .grid-2, .media-grid-2, .ref-grid-3 {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 12px;
+    }
+    .grid-4 > *, .grid-3 > *, .grid-2 > *, .media-grid-2 > *, .ref-grid-3 > * {
+      min-width: 0;
+    }
+    .card, .phase-card { padding: 16px; }
+    .kpi-card { padding: 14px 16px; }
+    .kpi-val { font-size: clamp(25px, 7vw, 30px); }
+    .kpi-label { font-size: 15px; }
+    .kpi-note { font-size: 14px; line-height: 1.5; }
+
+    .tbd {
+      white-space: normal;
+      max-width: 100%;
+      font-size: 14px;
+      line-height: 1.5;
+      overflow-wrap: anywhere;
+    }
+    .tag { font-size: 13px; max-width: 100%; line-height: 1.5; }
+    .phase-step { font-size: 13px; }
+    .callout { padding: 14px; font-size: 15px; }
+
+    .table-wrap {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: auto;
+      background: transparent;
+      border: 0;
+      box-shadow: none;
+      border-radius: 0;
+      -webkit-overflow-scrolling: touch;
+    }
+    .table-wrap table, .table-wrap tbody {
+      display: block;
+      width: 100%;
+      min-width: 0;
+    }
+    .table-wrap table { font-size: 16px; }
+    .table-wrap thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      clip-path: inset(50%);
+      white-space: nowrap;
+      border: 0;
+    }
+    .table-wrap tbody tr {
+      display: block;
+      width: 100%;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      margin: 0 0 12px;
+    }
+    .table-wrap tbody tr:last-child { margin-bottom: 0; }
+    .table-wrap th, .table-wrap td {
+      width: auto !important;
+      min-width: 0;
+    }
+    .table-wrap tbody td {
+      display: block;
+      padding: 10px 16px;
+      border-bottom: 0;
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-wrap: break-word;
+    }
+    .table-wrap tbody td:first-child {
+      background: #F0F5F9;
+      color: var(--navy);
+      padding-top: 12px;
+      padding-bottom: 12px;
+      margin-bottom: 4px;
+    }
+    .table-wrap tbody td:last-child { padding-bottom: 14px; }
+    .table-wrap tbody td:nth-child(n+2)::before {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--steel);
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.45;
+    }
+    body[data-lang="ko"] .table-wrap tbody td:nth-child(n+2)::before { content: attr(data-label-ko); }
+    body[data-lang="en"] .table-wrap tbody td:nth-child(n+2)::before { content: attr(data-label-en); }
+    body[data-lang="id"] .table-wrap tbody td:nth-child(n+2)::before { content: attr(data-label-id); }
+    td span[style*="font-size"] { font-size: 14px !important; }
+
+    .diagram-box { padding: 10px; }
+    .diagram-box > svg { display: none; }
+    .diagram-box > svg.diagram-mobile {
+      display: block;
+      width: 100%;
+      max-width: 520px;
+      height: auto;
+      margin: 0 auto;
+    }
+
+    img, .media-card img, .ref-wide img, .ref-card img, .banner-fig img {
+      max-width: 100%;
+      height: auto;
+      max-height: none;
+      object-fit: contain;
+    }
+    .media-card img, .ref-wide img, .banner-fig img { width: 100%; }
+    .ref-card img {
+      width: 100%;
+      max-width: 320px;
+    }
+    .ref-box { padding: 12px; margin-top: 14px; }
+    .ref-box > p { font-size: 14px !important; }
+    .ref-card { padding: 12px; }
+    .media-cap, .ref-card .media-cap { font-size: 15px; line-height: 1.6; }
+    .media-cap { padding: 12px 14px; }
+    .media-cap strong { font-size: 16px; line-height: 1.45; margin-bottom: 4px; }
+    .media-credit { font-size: 13px; line-height: 1.5; }
+    .footer {
+      flex-direction: column;
+      padding: 18px 16px 36px;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+  }
 </style>
 </head>
 <body data-lang="ko">
@@ -907,28 +1173,28 @@
         </thead>
         <tbody>
           <tr>
-            <td><strong><span class="lang-ko">1. 저유분 감자·뿌리채소 스낵</span><span class="lang-en">1. Low-Oil Potato &amp; Root Crisps</span><span class="lang-id">1. Keripik Kentang &amp; Umbi Rendah Minyak</span></strong></td>
-            <td><span class="lang-ko">기름 함량 저감·바삭한 식감·튀김 시간 단축</span><span class="lang-en">Lower oil uptake, crisp texture, shorter fry time</span><span class="lang-id">Kadar minyak lebih rendah, tekstur renyah</span></td>
-            <td>Yomart, XPRESS, K3MART Gading Serpong &amp; SCBD</td>
-            <td><span class="tbd"><span class="lang-ko">SKU·단가 협의 필요</span><span class="lang-en">TBD</span><span class="lang-id">Perlu Diskusi</span></span></td>
+            <td data-label-ko="제안 카테고리" data-label-en="Proposed Category" data-label-id="Kategori Usulan"><strong><span class="lang-ko">1. 저유분 감자·뿌리채소 스낵</span><span class="lang-en">1. Low-Oil Potato &amp; Root Crisps</span><span class="lang-id">1. Keripik Kentang &amp; Umbi Rendah Minyak</span></strong></td>
+            <td data-label-ko="PEF 적용 이점" data-label-en="PEF Benefit" data-label-id="Keunggulan PEF"><span class="lang-ko">기름 함량 저감·바삭한 식감·튀김 시간 단축</span><span class="lang-en">Lower oil uptake, crisp texture, shorter fry time</span><span class="lang-id">Kadar minyak lebih rendah, tekstur renyah</span></td>
+            <td data-label-ko="적합 채널 포맷" data-label-en="Target Formats" data-label-id="Format Gerai Sesuai">Yomart, XPRESS, K3MART Gading Serpong &amp; SCBD</td>
+            <td data-label-ko="규격 · 단가 · 유통기한" data-label-en="Spec · Price · Shelf Life" data-label-id="Spesifikasi · Harga · Masa Simpan"><span class="tbd"><span class="lang-ko">SKU·단가 협의 필요</span><span class="lang-en">TBD</span><span class="lang-id">Perlu Diskusi</span></span></td>
           </tr>
           <tr>
-            <td><strong><span class="lang-ko">2. 비열 건조 과일·채소 스낵 / 토핑</span><span class="lang-en">2. Non-Thermal Dried Fruit &amp; Veg / Toppings</span><span class="lang-id">2. Buah &amp; Sayur Kering / Topping Ramen</span></strong></td>
-            <td><span class="lang-ko">색상·영양소 보존, 건조 효율 향상, 빠른 복원성</span><span class="lang-en">Preserved color/nutrients, fast rehydration</span><span class="lang-id">Warna &amp; nutrisi terjaga, cepat mengembang</span></td>
-            <td>Yomart FRESH, K3MART Merdeka 24h (Ramen), Yogyaonline</td>
-            <td><span class="tbd"><span class="lang-ko">SKU·단가 협의 필요</span><span class="lang-en">TBD</span><span class="lang-id">Perlu Diskusi</span></span></td>
+            <td data-label-ko="제안 카테고리" data-label-en="Proposed Category" data-label-id="Kategori Usulan"><strong><span class="lang-ko">2. 비열 건조 과일·채소 스낵 / 토핑</span><span class="lang-en">2. Non-Thermal Dried Fruit &amp; Veg / Toppings</span><span class="lang-id">2. Buah &amp; Sayur Kering / Topping Ramen</span></strong></td>
+            <td data-label-ko="PEF 적용 이점" data-label-en="PEF Benefit" data-label-id="Keunggulan PEF"><span class="lang-ko">색상·영양소 보존, 건조 효율 향상, 빠른 복원성</span><span class="lang-en">Preserved color/nutrients, fast rehydration</span><span class="lang-id">Warna &amp; nutrisi terjaga, cepat mengembang</span></td>
+            <td data-label-ko="적합 채널 포맷" data-label-en="Target Formats" data-label-id="Format Gerai Sesuai">Yomart FRESH, K3MART Merdeka 24h (Ramen), Yogyaonline</td>
+            <td data-label-ko="규격 · 단가 · 유통기한" data-label-en="Spec · Price · Shelf Life" data-label-id="Spesifikasi · Harga · Masa Simpan"><span class="tbd"><span class="lang-ko">SKU·단가 협의 필요</span><span class="lang-en">TBD</span><span class="lang-id">Perlu Diskusi</span></span></td>
           </tr>
           <tr>
-            <td><strong><span class="lang-ko">3. 비열 향미 추출 커피 · 과채 음료</span><span class="lang-en">3. PEF-Extracted Coffee &amp; Cold-Pressed Juice</span><span class="lang-id">3. Kopi Ekstraksi Aroma &amp; Jus Segar PEF</span></strong></td>
-            <td><span class="lang-ko">저온 추출로 향미 손실 최소화, 높은 착즙 수율</span><span class="lang-en">Low-temp aroma retention, higher extraction yield</span><span class="lang-id">Aroma terjaga pada suhu rendah, rendemen tinggi</span></td>
-            <td>Yomart FRESH, Yo! Coffee, K3MART SCBD &amp; Merdeka</td>
-            <td><span class="tbd"><span class="lang-ko">냉장/상온 사양 협의</span><span class="lang-en">Cold/Ambient TBD</span><span class="lang-id">Spesifikasi Rantai Dingin</span></span></td>
+            <td data-label-ko="제안 카테고리" data-label-en="Proposed Category" data-label-id="Kategori Usulan"><strong><span class="lang-ko">3. 비열 향미 추출 커피 · 과채 음료</span><span class="lang-en">3. PEF-Extracted Coffee &amp; Cold-Pressed Juice</span><span class="lang-id">3. Kopi Ekstraksi Aroma &amp; Jus Segar PEF</span></strong></td>
+            <td data-label-ko="PEF 적용 이점" data-label-en="PEF Benefit" data-label-id="Keunggulan PEF"><span class="lang-ko">저온 추출로 향미 손실 최소화, 높은 착즙 수율</span><span class="lang-en">Low-temp aroma retention, higher extraction yield</span><span class="lang-id">Aroma terjaga pada suhu rendah, rendemen tinggi</span></td>
+            <td data-label-ko="적합 채널 포맷" data-label-en="Target Formats" data-label-id="Format Gerai Sesuai">Yomart FRESH, Yo! Coffee, K3MART SCBD &amp; Merdeka</td>
+            <td data-label-ko="규격 · 단가 · 유통기한" data-label-en="Spec · Price · Shelf Life" data-label-id="Spesifikasi · Harga · Masa Simpan"><span class="tbd"><span class="lang-ko">냉장/상온 사양 협의</span><span class="lang-en">Cold/Ambient TBD</span><span class="lang-id">Spesifikasi Rantai Dingin</span></span></td>
           </tr>
           <tr>
-            <td><strong><span class="lang-ko">4. 신속 절임·연화 즉석 사이드 (할랄)</span><span class="lang-en">4. Quick-Brined Sides &amp; Tenderized Halal Toppings</span><span class="lang-id">4. Pelengkap Kimchi &amp; Topping Daging Halal</span></strong></td>
-            <td><span class="lang-ko">염수·양념 침투 촉진 및 육류 연화·균일 품질</span><span class="lang-en">Faster brining/marination &amp; tender texture</span><span class="lang-id">Penyerapan bumbu lebih merata &amp; tekstur empuk</span></td>
-            <td>K3MART Merdeka 24h (DIY), Yomart FRESH</td>
-            <td><span class="tbd"><span class="lang-ko">할랄 인증 후 확정</span><span class="lang-en">Post-Halal Verification</span><span class="lang-id">Pasca Sertifikasi Halal</span></span></td>
+            <td data-label-ko="제안 카테고리" data-label-en="Proposed Category" data-label-id="Kategori Usulan"><strong><span class="lang-ko">4. 신속 절임·연화 즉석 사이드 (할랄)</span><span class="lang-en">4. Quick-Brined Sides &amp; Tenderized Halal Toppings</span><span class="lang-id">4. Pelengkap Kimchi &amp; Topping Daging Halal</span></strong></td>
+            <td data-label-ko="PEF 적용 이점" data-label-en="PEF Benefit" data-label-id="Keunggulan PEF"><span class="lang-ko">염수·양념 침투 촉진 및 육류 연화·균일 품질</span><span class="lang-en">Faster brining/marination &amp; tender texture</span><span class="lang-id">Penyerapan bumbu lebih merata &amp; tekstur empuk</span></td>
+            <td data-label-ko="적합 채널 포맷" data-label-en="Target Formats" data-label-id="Format Gerai Sesuai">K3MART Merdeka 24h (DIY), Yomart FRESH</td>
+            <td data-label-ko="규격 · 단가 · 유통기한" data-label-en="Spec · Price · Shelf Life" data-label-id="Spesifikasi · Harga · Masa Simpan"><span class="tbd"><span class="lang-ko">할랄 인증 후 확정</span><span class="lang-en">Post-Halal Verification</span><span class="lang-id">Pasca Sertifikasi Halal</span></span></td>
           </tr>
         </tbody>
       </table>
@@ -1052,24 +1318,24 @@
         </thead>
         <tbody>
           <tr>
-            <td><strong><span class="lang-ko">한국 PEF 기술·제조 파트너</span><span class="lang-en">Korean PEF Tech / Mfg. Partner</span><span class="lang-id">Mitra Teknologi &amp; Manufaktur PEF Korea</span></strong><br><span style="font-size:0.8rem;color:var(--muted);">(㈜코러싱 등 가공 협력망)</span></td>
-            <td>
+            <td data-label-ko="주체" data-label-en="Party" data-label-id="Pihak"><strong><span class="lang-ko">한국 PEF 기술·제조 파트너</span><span class="lang-en">Korean PEF Tech / Mfg. Partner</span><span class="lang-id">Mitra Teknologi &amp; Manufaktur PEF Korea</span></strong><br><span style="font-size:0.8rem;color:var(--muted);">(㈜코러싱 등 가공 협력망)</span></td>
+            <td data-label-ko="주요 역할 및 책임 (제안안)" data-label-en="Proposed Roles &amp; Responsibilities" data-label-id="Usulan Peran &amp; Tanggung Jawab">
               <span class="lang-ko">• 40kV PEF-CIA 비열 가공 기술 적용 및 품질 표준화<br>• 시제품(샘플) 생산, 공정 데이터·품질 성적서·수출 서류 지원<br>• (Track C 시) 장비 사양 설계·설치·운전 기술 교육</span>
               <span class="lang-en">• 40kV PEF-CIA non-thermal processing &amp; quality standardization<br>• Pilot sample production, process data, COA &amp; export documentation support<br>• (Track C) Equipment specification, installation &amp; technical training</span>
               <span class="lang-id">• Penerapan teknologi PEF-CIA 40kV &amp; standardisasi mutu produksi<br>• Produksi sampel uji coba, penyediaan data proses, COA &amp; dokumen ekspor<br>• (Opsi Track C) Spesifikasi, instalasi &amp; pelatihan teknis mesin</span>
             </td>
           </tr>
           <tr>
-            <td><strong><span class="lang-ko">주식회사 온나무 (ONNAMU)</span><span class="lang-en">ONNAMU Co., Ltd.</span><span class="lang-id">ONNAMU Co., Ltd.</span></strong><br><span style="font-size:0.8rem;color:var(--muted);">(한국–인도네시아 사업 총괄)</span></td>
-            <td>
+            <td data-label-ko="주체" data-label-en="Party" data-label-id="Pihak"><strong><span class="lang-ko">주식회사 온나무 (ONNAMU)</span><span class="lang-en">ONNAMU Co., Ltd.</span><span class="lang-id">ONNAMU Co., Ltd.</span></strong><br><span style="font-size:0.8rem;color:var(--muted);">(한국–인도네시아 사업 총괄)</span></td>
+            <td data-label-ko="주요 역할 및 책임 (제안안)" data-label-en="Proposed Roles &amp; Responsibilities" data-label-id="Usulan Peran &amp; Tanggung Jawab">
               <span class="lang-ko">• 채널별 SKU 기획·현지화(패키징·3개국어 스토리텔링·마케팅 자료)<br>• 한국 제조사–현지 수입사–유통사 간 단일 소통 창구 및 공급 일정 관리<br>• BPOM·BPJPH 인허가 서류 조율 및 파일럿 성과 리뷰 주도</span>
               <span class="lang-en">• Channel-specific SKU curation, localization &amp; buyer marketing toolkit<br>• Single point of coordination across Korean manufacturer, importer &amp; retailer<br>• Regulatory documentation coordination (BPOM/BPJPH) &amp; pilot KPI reviews</span>
               <span class="lang-id">• Kurasi SKU sesuai format gerai, lokalisasi kemasan &amp; materi pemasaran<br>• Koordinator utama antara pabrikan Korea, importir &amp; mitra ritel<br>• Koordinasi dokumen regulasi (BPOM/BPJPH) &amp; evaluasi kinerja uji coba</span>
             </td>
           </tr>
           <tr>
-            <td><strong><span class="lang-ko">인도네시아 유통 파트너</span><span class="lang-en">Indonesian Retail / Distribution Partner</span><span class="lang-id">Mitra Ritel / Distributor Indonesia</span></strong><br><span style="font-size:0.8rem;color:var(--muted);">(Yomart, K3MART 등 바이어)</span></td>
-            <td>
+            <td data-label-ko="주체" data-label-en="Party" data-label-id="Pihak"><strong><span class="lang-ko">인도네시아 유통 파트너</span><span class="lang-en">Indonesian Retail / Distribution Partner</span><span class="lang-id">Mitra Ritel / Distributor Indonesia</span></strong><br><span style="font-size:0.8rem;color:var(--muted);">(Yomart, K3MART 등 바이어)</span></td>
+            <td data-label-ko="주요 역할 및 책임 (제안안)" data-label-en="Proposed Roles &amp; Responsibilities" data-label-id="Usulan Peran &amp; Tanggung Jawab">
               <span class="lang-ko">• 타깃 카테고리·가격대 가이드 제시 및 파일럿 테스트 매장 지정<br>• 매장 진열·프로모션 운영 및 POS 판매·재구매 데이터 공유 <span class="tbd">공유 범위 협의</span><br>• (수입 라이선스 보유 시) 통관·현지 물류 협업 또는 지정 수입사 연계</span>
               <span class="lang-en">• Category/price-point guidance &amp; pilot store selection<br>• In-store merchandising, promotional execution &amp; POS sell-through feedback <span class="tbd">Scope TBD</span><br>• Local logistics/import collaboration (directly or via designated importer)</span>
               <span class="lang-id">• Arahan kategori/rentang harga serta penetapan gerai uji coba<br>• Penataan rak, pelaksanaan promosi &amp; berbagi data penjualan POS <span class="tbd">Cakupan Perlu Diskusi</span><br>• Kolaborasi logistik lokal &amp; impor (langsung atau melalui importir resmi)</span>
@@ -1209,29 +1475,29 @@
         </thead>
         <tbody>
           <tr>
-            <td><strong><span class="lang-ko">공급 단가 및 무역 조건</span><span class="lang-en">Unit Price &amp; Incoterms</span><span class="lang-id">Harga Satuan &amp; Incoterms</span></strong></td>
-            <td><span class="lang-ko">FOB 한국항 / CIF 자카르타 / DDP 자카르타·반둥 물류센터 중 선택</span><span class="lang-en">FOB Korea / CIF Jakarta / DDP Jakarta–Bandung DC options</span><span class="lang-id">Pilihan FOB Korea / CIF Jakarta / DDP Gudang Jakarta–Bandung</span></td>
-            <td><span class="tbd"><span class="lang-ko">SKU 확정 후 견적</span><span class="lang-en">Quote Post-SKU</span><span class="lang-id">Penawaran Pasca SKU</span></span></td>
+            <td data-label-ko="협의 항목" data-label-en="Commercial Item" data-label-id="Item Komersial"><strong><span class="lang-ko">공급 단가 및 무역 조건</span><span class="lang-en">Unit Price &amp; Incoterms</span><span class="lang-id">Harga Satuan &amp; Incoterms</span></strong></td>
+            <td data-label-ko="검토 기준" data-label-en="Basis for Discussion" data-label-id="Dasar Pembahasan"><span class="lang-ko">FOB 한국항 / CIF 자카르타 / DDP 자카르타·반둥 물류센터 중 선택</span><span class="lang-en">FOB Korea / CIF Jakarta / DDP Jakarta–Bandung DC options</span><span class="lang-id">Pilihan FOB Korea / CIF Jakarta / DDP Gudang Jakarta–Bandung</span></td>
+            <td data-label-ko="현재 상태" data-label-en="Status" data-label-id="Status"><span class="tbd"><span class="lang-ko">SKU 확정 후 견적</span><span class="lang-en">Quote Post-SKU</span><span class="lang-id">Penawaran Pasca SKU</span></span></td>
           </tr>
           <tr>
-            <td><strong><span class="lang-ko">최소 주문 수량 (MOQ)</span><span class="lang-en">Minimum Order Quantity (MOQ)</span><span class="lang-id">Jumlah Pesanan Minimum (MOQ)</span></strong></td>
-            <td><span class="lang-ko">파일럿 소량 테스트 물량과 정규 공급 물량을 분리해 유연하게 설정</span><span class="lang-en">Flexible small-batch pilot MOQ separate from regular replenishment</span><span class="lang-id">MOQ uji coba skala kecil terpisah dari pasokan reguler</span></td>
-            <td><span class="tbd"><span class="lang-ko">협의 필요</span><span class="lang-en">To Be Discussed</span><span class="lang-id">Perlu Diskusi</span></span></td>
+            <td data-label-ko="협의 항목" data-label-en="Commercial Item" data-label-id="Item Komersial"><strong><span class="lang-ko">최소 주문 수량 (MOQ)</span><span class="lang-en">Minimum Order Quantity (MOQ)</span><span class="lang-id">Jumlah Pesanan Minimum (MOQ)</span></strong></td>
+            <td data-label-ko="검토 기준" data-label-en="Basis for Discussion" data-label-id="Dasar Pembahasan"><span class="lang-ko">파일럿 소량 테스트 물량과 정규 공급 물량을 분리해 유연하게 설정</span><span class="lang-en">Flexible small-batch pilot MOQ separate from regular replenishment</span><span class="lang-id">MOQ uji coba skala kecil terpisah dari pasokan reguler</span></td>
+            <td data-label-ko="현재 상태" data-label-en="Status" data-label-id="Status"><span class="tbd"><span class="lang-ko">협의 필요</span><span class="lang-en">To Be Discussed</span><span class="lang-id">Perlu Diskusi</span></span></td>
           </tr>
           <tr>
-            <td><strong><span class="lang-ko">유통 마진 · 입점·판촉 조건</span><span class="lang-en">Trade Margin · Listing &amp; Promo</span><span class="lang-id">Margin · Listing &amp; Promosi</span></strong></td>
-            <td><span class="lang-ko">유통사 표준 거래 조건(매입/위탁) 및 파일럿 공동 판촉 분담 구조</span><span class="lang-en">Retailer standard trading terms (outright/consignment) &amp; joint promo</span><span class="lang-id">Skema beli putus/konsinyasi sesuai standar ritel &amp; promosi bersama</span></td>
-            <td><span class="tbd"><span class="lang-ko">협의 필요</span><span class="lang-en">To Be Discussed</span><span class="lang-id">Perlu Diskusi</span></span></td>
+            <td data-label-ko="협의 항목" data-label-en="Commercial Item" data-label-id="Item Komersial"><strong><span class="lang-ko">유통 마진 · 입점·판촉 조건</span><span class="lang-en">Trade Margin · Listing &amp; Promo</span><span class="lang-id">Margin · Listing &amp; Promosi</span></strong></td>
+            <td data-label-ko="검토 기준" data-label-en="Basis for Discussion" data-label-id="Dasar Pembahasan"><span class="lang-ko">유통사 표준 거래 조건(매입/위탁) 및 파일럿 공동 판촉 분담 구조</span><span class="lang-en">Retailer standard trading terms (outright/consignment) &amp; joint promo</span><span class="lang-id">Skema beli putus/konsinyasi sesuai standar ritel &amp; promosi bersama</span></td>
+            <td data-label-ko="현재 상태" data-label-en="Status" data-label-id="Status"><span class="tbd"><span class="lang-ko">협의 필요</span><span class="lang-en">To Be Discussed</span><span class="lang-id">Perlu Diskusi</span></span></td>
           </tr>
           <tr>
-            <td><strong><span class="lang-ko">결제 조건 및 리드타임</span><span class="lang-en">Payment Terms &amp; Lead Time</span><span class="lang-id">Ketentuan Pembayaran &amp; Lead Time</span></strong></td>
-            <td><span class="lang-ko">생산·선적·통관 일정 및 결제 주기(T/T, L/C 또는 현지 정산)</span><span class="lang-en">Production, shipping &amp; customs schedule; T/T, L/C or local settlement</span><span class="lang-id">Jadwal produksi, pengiriman &amp; pembayaran (T/T, L/C atau lokal)</span></td>
-            <td><span class="tbd"><span class="lang-ko">협의 필요</span><span class="lang-en">To Be Discussed</span><span class="lang-id">Perlu Diskusi</span></span></td>
+            <td data-label-ko="협의 항목" data-label-en="Commercial Item" data-label-id="Item Komersial"><strong><span class="lang-ko">결제 조건 및 리드타임</span><span class="lang-en">Payment Terms &amp; Lead Time</span><span class="lang-id">Ketentuan Pembayaran &amp; Lead Time</span></strong></td>
+            <td data-label-ko="검토 기준" data-label-en="Basis for Discussion" data-label-id="Dasar Pembahasan"><span class="lang-ko">생산·선적·통관 일정 및 결제 주기(T/T, L/C 또는 현지 정산)</span><span class="lang-en">Production, shipping &amp; customs schedule; T/T, L/C or local settlement</span><span class="lang-id">Jadwal produksi, pengiriman &amp; pembayaran (T/T, L/C atau lokal)</span></td>
+            <td data-label-ko="현재 상태" data-label-en="Status" data-label-id="Status"><span class="tbd"><span class="lang-ko">협의 필요</span><span class="lang-en">To Be Discussed</span><span class="lang-id">Perlu Diskusi</span></span></td>
           </tr>
           <tr>
-            <td><strong><span class="lang-ko">채널 범위 · 독점 여부</span><span class="lang-en">Channel Scope &amp; Exclusivity</span><span class="lang-id">Cakupan Kanal &amp; Eksklusivitas</span></strong></td>
-            <td><span class="lang-ko">특정 SKU·지역·기간 한정 우선 공급 또는 PB 전용 개발 가능 여부</span><span class="lang-en">Optional time-/SKU-limited priority supply or exclusive PB items</span><span class="lang-id">Opsi pasokan prioritas terbatas per SKU/wilayah atau produk PB eksklusif</span></td>
-            <td><span class="tbd"><span class="lang-ko">협의 필요</span><span class="lang-en">To Be Discussed</span><span class="lang-id">Perlu Diskusi</span></span></td>
+            <td data-label-ko="협의 항목" data-label-en="Commercial Item" data-label-id="Item Komersial"><strong><span class="lang-ko">채널 범위 · 독점 여부</span><span class="lang-en">Channel Scope &amp; Exclusivity</span><span class="lang-id">Cakupan Kanal &amp; Eksklusivitas</span></strong></td>
+            <td data-label-ko="검토 기준" data-label-en="Basis for Discussion" data-label-id="Dasar Pembahasan"><span class="lang-ko">특정 SKU·지역·기간 한정 우선 공급 또는 PB 전용 개발 가능 여부</span><span class="lang-en">Optional time-/SKU-limited priority supply or exclusive PB items</span><span class="lang-id">Opsi pasokan prioritas terbatas per SKU/wilayah atau produk PB eksklusif</span></td>
+            <td data-label-ko="현재 상태" data-label-en="Status" data-label-id="Status"><span class="tbd"><span class="lang-ko">협의 필요</span><span class="lang-en">To Be Discussed</span><span class="lang-id">Perlu Diskusi</span></span></td>
           </tr>
         </tbody>
       </table>
@@ -1355,6 +1621,139 @@
     } catch (e) {}
   }
   applyLang(initial);
+})();
+</script>
+<script>
+(function() {
+  const original = document.querySelector('.diagram-box > svg');
+  if (!original) return;
+  const NS = 'http://www.w3.org/2000/svg';
+  const groups = [];
+  let current = null;
+  original.childNodes.forEach(function(node) {
+    if (node.nodeType === 8) {
+      if (/^\s*Step \d/.test(node.textContent)) {
+        current = [];
+        groups.push(current);
+      } else {
+        current = null;
+      }
+    } else if (node.nodeType === 1 && current && node.tagName.toLowerCase() !== 'defs') {
+      current.push(node.cloneNode(true));
+    }
+  });
+  if (groups.length !== 4) return;
+
+  function el(name, attrs) {
+    const e = document.createElementNS(NS, name);
+    Object.keys(attrs || {}).forEach(function(k) { e.setAttribute(k, attrs[k]); });
+    return e;
+  }
+
+  const svg = el('svg', {
+    'class': 'diagram-mobile',
+    'viewBox': '0 0 320 100',
+    'role': 'img',
+    'aria-label': original.getAttribute('aria-label')
+  });
+  const bg = el('rect', {x:0, y:0, width:320, height:100, rx:10, fill:'#F8FBFD'});
+  svg.appendChild(bg);
+  original.parentNode.appendChild(svg);
+  svg.style.cssText = 'display:block;position:absolute;visibility:hidden;width:320px;height:auto;pointer-events:none;';
+
+  let y = 8;
+  groups.forEach(function(group, index) {
+    const g = el('g');
+    svg.appendChild(g);
+    const rect = group.find(function(n) { return n.tagName.toLowerCase() === 'rect'; });
+    const texts = group.filter(function(n) { return n.tagName.toLowerCase() === 'text'; });
+    const icons = group.slice(1).filter(function(n) { return n.tagName.toLowerCase() !== 'text'; });
+    const box = rect.cloneNode(true);
+    box.setAttribute('x', 8);
+    box.setAttribute('y', y);
+    box.setAttribute('width', 304);
+    g.appendChild(box);
+
+    const iconLayout = [
+      {cx:126, cy:86, scale:0.70},
+      {cx:379, cy:86, scale:0.36},
+      {cx:630, cy:86, scale:0.74}
+    ];
+    const textX = index < 3 ? 76 : 24;
+    const maxWidth = index < 3 ? 224 : 272;
+    let ty = y + 26;
+
+    texts.forEach(function(t) {
+      const title = t.getAttribute('font-weight') === '700';
+      const size = title ? 16 : 15;
+      const text = t.cloneNode(false);
+      text.setAttribute('x', textX);
+      text.setAttribute('y', ty);
+      text.setAttribute('text-anchor', 'start');
+      text.setAttribute('font-size', size);
+      g.appendChild(text);
+
+      let parts;
+      const raw = t.textContent;
+      if (index < 3 && !title && raw.includes(' / ')) {
+        const cut = raw.indexOf(' / ') + 3;
+        parts = [raw.slice(0, cut), raw.slice(cut)];
+      } else {
+        parts = [raw];
+      }
+
+      const lines = [];
+      parts.forEach(function(part) {
+        const words = part.match(/\S+\s*/g) || [];
+        let line = '';
+        words.forEach(function(word) {
+          const candidate = line + word;
+          text.textContent = candidate.trim();
+          if (line && text.getComputedTextLength() > maxWidth) {
+            lines.push(line);
+            line = word;
+          } else {
+            line = candidate;
+          }
+        });
+        if (line) lines.push(line);
+      });
+      text.textContent = '';
+      lines.forEach(function(line, i) {
+        const span = el('tspan', {x:textX, y:ty});
+        span.textContent = line;
+        text.appendChild(span);
+        ty += 21;
+      });
+      if (title) ty += 3;
+    });
+
+    const height = Math.max(index < 3 ? 96 : 0, ty - y + 2);
+    box.setAttribute('height', height);
+
+    if (index < 3) {
+      const conf = iconLayout[index];
+      const icon = el('g', {
+        transform: 'translate(43 ' + (y + height / 2) + ') scale(' + conf.scale + ') translate(' + (-conf.cx) + ' ' + (-conf.cy) + ')'
+      });
+      icons.forEach(function(n) { icon.appendChild(n); });
+      g.appendChild(icon);
+    }
+
+    y += height;
+    if (index < groups.length - 1) {
+      svg.appendChild(el('path', {
+        d: 'M160 ' + (y + 4) + ' V' + (y + 17) + ' M154 ' + (y + 11) + ' L160 ' + (y + 17) + ' L166 ' + (y + 11),
+        fill: 'none', stroke: '#12826A', 'stroke-width': 2.2,
+        'stroke-linecap': 'round', 'stroke-linejoin': 'round'
+      }));
+      y += 22;
+    }
+  });
+  y += 8;
+  bg.setAttribute('height', y);
+  svg.setAttribute('viewBox', '0 0 320 ' + y);
+  svg.removeAttribute('style');
 })();
 </script>
 </body>
