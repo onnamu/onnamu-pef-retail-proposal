@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title data-ko="주식회사 온나무 — PEF 비열 가공 식품 인도네시아 유통 공급 제안서" data-en="ONNAMU — Indonesia Retail Supply Proposal: PEF Non-Thermal Processed Foods" data-id="ONNAMU — Proposal Pasokan Ritel Indonesia: Pangan Olahan Non-Termal PEF">주식회사 온나무 — PEF 비열 가공 식품 인도네시아 유통 공급 제안서</title>
+<title data-ko="ONNAMU × Brighten × ATE 공동 제안 — PEF 비열 가공 식품 인도네시아 유통 공급 제안서" data-en="ONNAMU × Brighten × ATE Joint Proposal — Indonesia Retail Supply: PEF Non-Thermal Processed Foods" data-id="Proposal Bersama ONNAMU × Brighten × ATE — Pasokan Ritel Indonesia: Pangan Olahan Non-Termal PEF">ONNAMU × Brighten × ATE 공동 제안 — PEF 비열 가공 식품 인도네시아 유통 공급 제안서</title>
 <style>
   :root {
     --navy: #0F2537;
@@ -777,6 +777,79 @@
       line-height: 1.6;
     }
   }
+
+  /* Joint proposal v1.3 */
+  .co-hero { margin: 0 0 22px; max-width: 760px; }
+  .co-title, .co-footer-title { font-size: 1.16rem; line-height: 1.4; font-weight: 800; margin-bottom: 10px; }
+  .co-badges { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  .co-badge {
+    display: flex; align-items: center; justify-content: center; min-width: 0;
+    min-height: 48px; padding: 8px 6px; border-radius: 10px;
+    border: 1px solid var(--line); background: var(--white); color: var(--navy);
+    font-size: 1.08rem; line-height: 1.3; font-weight: 700; text-align: center;
+  }
+  .hero .co-badge { background: rgba(255,255,255,.10); border-color: rgba(255,255,255,.42); color: #fff; }
+  .co-hero-note { margin-top: 8px; font-size: .9rem; color: rgba(255,255,255,.84); }
+  .co-hero-link { color: #8BF0D3; text-decoration: none; }
+  .co-hero-link:hover { text-decoration: underline; }
+  .co-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .co-card { min-width: 0; border-top: 3px solid var(--emerald); overflow-wrap: break-word; }
+  .co-equal {
+    display: inline-block; background: var(--emerald-light); color: #0C6B56;
+    border-radius: 5px; padding: 2px 8px; margin-bottom: 10px;
+    font-size: .86rem; line-height: 1.5; font-weight: 700;
+  }
+  .co-card h3, .co-card h4 { margin: 0 0 10px; font-size: 1.12rem; line-height: 1.4; color: var(--navy); }
+  .co-role { border-top: 1px solid var(--line); padding-top: 12px; margin-top: 14px; margin-bottom: 8px; color: var(--navy); }
+  .co-label { display: block; font-size: .86rem; color: var(--muted); margin-bottom: 2px; }
+  .co-intro { margin-bottom: 16px; }
+  .co-note { margin: 0; color: var(--muted); font-size: .93rem; }
+  .co-supply-intro { margin: 0 0 14px; }
+  .co-table-sub { display: inline-block; margin-top: 4px; font-size: .88rem; line-height: 1.5; color: var(--muted); }
+  .co-contact-head { margin: 24px 0 12px; }
+  .co-contact-head p { margin: 0; color: var(--muted); }
+  .co-contact-list { margin: 0; }
+  .co-contact-list > div { padding: 9px 0; border-top: 1px solid var(--line); }
+  .co-contact-list > div:last-child { padding-bottom: 0; }
+  .co-contact-list dt { font-size: .9rem; font-weight: 700; color: var(--muted); margin-bottom: 3px; }
+  .co-contact-list dd { margin: 0; }
+  .co-media { margin-top: 16px; }
+  .co-footer { width: 100%; padding-top: 6px; margin-bottom: 6px; }
+  .co-footer-title { color: var(--navy); }
+  .co-footer .co-badges { margin-bottom: 10px; }
+  #partners .tbd, #co-contacts .tbd { white-space: normal; max-width: 100%; }
+  body[data-lang="ko"] :is(#partners, .co-contact, #supply) { word-break: keep-all; overflow-wrap: break-word; }
+  @media screen and (min-width: 769px) {
+    .topbar-inner { gap: 10px; }
+    .brand { font-size: .96rem; white-space: nowrap; }
+    .nav-links { gap: 12px; }
+  }
+  @media screen and (min-width: 769px) and (max-width: 1199px) {
+    .topbar-inner { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 6px 12px; }
+    .topbar-inner .brand { grid-column: 1; grid-row: 1; }
+    .topbar-inner .controls { grid-column: 2; grid-row: 1; }
+    .topbar-inner .nav-links { grid-column: 1 / -1; grid-row: 2; }
+  }
+  @media screen and (max-width: 900px) {
+    .co-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  }
+  @media screen and (max-width: 768px) {
+    .co-hero { margin-bottom: 18px; }
+    .co-title, .co-footer-title { font-size: 17px; margin-bottom: 9px; }
+    .co-badges { gap: 8px; }
+    .co-badge { min-height: 44px; padding: 8px 3px; font-size: 16px; }
+    .co-hero-note { font-size: 14px; line-height: 1.5; }
+    .co-equal, .co-label, .co-table-sub { font-size: 14px; }
+    .co-card h3, .co-card h4 { font-size: 19px; }
+    .co-card p, .co-card li { font-size: 16px; }
+    .co-note, .co-contact-list dt { font-size: 15px; }
+    .co-hero-link { display: inline-flex; align-items: center; min-height: 40px; }
+  }
+  @media print {
+    .co-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .co-footer { break-inside: avoid; }
+    .hero .co-badge { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
 </style>
 </head>
 <body data-lang="ko">
@@ -786,9 +859,10 @@
   <div class="topbar-inner">
     <a class="brand" href="#top">
       <span class="brand-dot"></span>
-      <span>ONNAMU · PEF RETAIL PROPOSAL</span>
+      <span>ONNAMU × Brighten × ATE</span>
     </a>
     <nav class="nav-links" aria-label="Section navigation">
+      <a href="#partners"><span class="lang-ko">제안 주체</span><span class="lang-en">Partners</span><span class="lang-id">Mitra Pengusul</span></a>
       <a href="#summary"><span class="lang-ko">개요</span><span class="lang-en">Summary</span><span class="lang-id">Ringkasan</span></a>
       <a href="#tech"><span class="lang-ko">PEF 기술</span><span class="lang-en">PEF Tech</span><span class="lang-id">Teknologi PEF</span></a>
       <a href="#lineup"><span class="lang-ko">채널별 상품</span><span class="lang-en">Lineup</span><span class="lang-id">Lini Produk</span></a>
@@ -816,9 +890,14 @@
 <div class="hero" id="top">
   <div class="hero-inner">
     <div class="hero-badge">
-      <span class="lang-ko">B2B 유통 파트너 제안서 · Draft v1.1</span>
-      <span class="lang-en">B2B Retail Partner Proposal · Draft v1.1</span>
-      <span class="lang-id">Proposal Mitra Ritel B2B · Draf v1.1</span>
+      <span class="lang-ko">B2B 유통 파트너 제안서 · Draft v1.3</span>
+      <span class="lang-en">B2B Retail Partner Proposal · Draft v1.3</span>
+      <span class="lang-id">Proposal Mitra Ritel B2B · Draf v1.3</span>
+    </div>
+    <div class="co-hero">
+      <div class="co-title"><span class="lang-ko">ONNAMU × Brighten × ATE 공동 제안</span><span class="lang-en">ONNAMU × Brighten × ATE Joint Proposal</span><span class="lang-id">Proposal Bersama ONNAMU × Brighten × ATE</span></div>
+      <div class="co-badges"><span class="co-badge">ONNAMU</span><span class="co-badge">Brighten</span><span class="co-badge">ATE</span></div>
+      <div class="co-hero-note"><span class="lang-ko">세 회사가 동등한 파트너로 함께 제안합니다.</span><span class="lang-en">Three equal partners proposing together.</span><span class="lang-id">Tiga mitra setara yang mengajukan proposal bersama.</span></div>
     </div>
     <h1>
       <span class="lang-ko">PEF(펄스 전기장) 비열 가공 프리미엄 식품·음료<br>인도네시아 유통 채널 공급 제안서</span>
@@ -831,7 +910,7 @@
       <span class="lang-id">Proposal kerja sama pasokan ritel yang menghadirkan produk makanan dan minuman unggulan berbasis teknologi pengolahan non-termal Pulsed Electric Field (PEF) 40kV dari Korea—disesuaikan dengan format ritel modern Indonesia seperti Yomart (Yogya Group) dan K3MART.</span>
     </p>
     <div class="hero-meta">
-      <div><strong><span class="lang-ko">제안사:</span><span class="lang-en">Proposed by:</span><span class="lang-id">Pengusul:</span></strong> ONNAMU Co., Ltd. (주식회사 온나무)</div>
+      <div><a class="co-hero-link" href="#partners"><strong><span class="lang-ko">공동 제안사 및 역할 보기</span><span class="lang-en">View Co-Proposing Partners &amp; Roles</span><span class="lang-id">Lihat Mitra Pengusul &amp; Peran</span> →</strong></a></div>
       <div><strong><span class="lang-ko">대상:</span><span class="lang-en">Audience:</span><span class="lang-id">Target Mitra:</span></strong> <span class="lang-ko">인도네시아 리테일·편의점·유통 바이어</span><span class="lang-en">Indonesian Retail, Convenience &amp; Distribution Buyers</span><span class="lang-id">Buyer Ritel Modern, Minimarket &amp; Distributor Indonesia</span></div>
       <div><strong><span class="lang-ko">작성일:</span><span class="lang-en">Date:</span><span class="lang-id">Tanggal:</span></strong> 2026-12-30</div>
     </div>
@@ -840,10 +919,45 @@
 
 <main class="container">
 
-  <!-- SECTION 01: EXECUTIVE SUMMARY -->
-  <section id="summary">
+  <!-- PROPOSING PARTNERS -->
+  <section id="partners">
     <div class="sec-header">
       <span class="sec-num">01</span>
+      <h2><span class="lang-ko">제안 주체</span><span class="lang-en">Proposing Partners</span><span class="lang-id">Mitra Pengusul</span></h2>
+    </div>
+    <div class="card co-intro">
+      <p><span class="lang-ko"><strong>주식회사 온나무, 브라이튼, ATE</strong> 세 회사가 동등한 사업 주체로서 이 제안을 함께 드립니다. 세 회사는 대등한 파트너로서 공동으로 협의하고 사업을 추진합니다.</span><span class="lang-en"><strong>ONNAMU, Brighten and ATE</strong> jointly present this proposal as three equal business entities. All three companies are equal partners in discussions and in carrying out the business.</span><span class="lang-id"><strong>ONNAMU, Brighten, dan ATE</strong> bersama-sama menyampaikan proposal ini sebagai tiga badan usaha yang setara. Ketiga perusahaan merupakan mitra yang setara dalam pembahasan maupun pelaksanaan bisnis.</span></p>
+<p class="co-note"><span class="lang-ko">역할 분담은 협의를 위한 제안안입니다. 최종 역할과 계약 구조: <span class="tbd">[확인 필요]</span></span><span class="lang-en">The division of roles is a proposal for discussion. Final roles and contract structure: <span class="tbd">[to be confirmed]</span></span><span class="lang-id">Pembagian peran merupakan usulan untuk dibahas. Peran akhir dan struktur kontrak: <span class="tbd">[perlu dikonfirmasi]</span></span></p>
+    </div>
+    <div class="co-grid">
+      <article class="card co-card">
+        <div class="co-equal"><span class="lang-ko">동등한 공동 제안 주체</span><span class="lang-en">Equal Co-Proposing Partner</span><span class="lang-id">Mitra Pengusul Setara</span></div>
+        <h3><span class="lang-ko">주식회사 온나무 (ONNAMU)</span><span class="lang-en">ONNAMU Co., Ltd. (주식회사 온나무)</span><span class="lang-id">ONNAMU Co., Ltd. (주식회사 온나무)</span></h3>
+        <p><span class="lang-ko">한국의 PEF 가공 기술과 인도네시아 유통 채널을 연결하고, 현지 수입·유통 파트너와 함께 공급을 조율합니다.</span><span class="lang-en">Connects Korean PEF processing technology with Indonesian retail channels and coordinates supply with local import and distribution partners.</span><span class="lang-id">Menghubungkan teknologi pengolahan PEF Korea dengan kanal ritel Indonesia serta mengoordinasikan pasokan bersama mitra impor dan distribusi lokal.</span></p>
+        <div class="co-role"><span class="co-label"><span class="lang-ko">본 사업에서의 역할 (제안안)</span><span class="lang-en">Proposed Role in This Business</span><span class="lang-id">Usulan Peran dalam Bisnis Ini</span></span><strong><span class="lang-ko">한국–인도네시아 사업 조율 및 상품 현지화</span><span class="lang-en">Korea–Indonesia Coordination &amp; Localization</span><span class="lang-id">Koordinasi Korea–Indonesia &amp; Lokalisasi Produk</span></strong></div>
+        <ul class="lang-ko"><li>채널별 상품 기획과 한국어·영어·인도네시아어 현지화</li><li>한국 제조사, 현지 수입사, 유통사 간 공급 일정 조율</li><li>BPOM·BPJPH 인허가 서류 조율 및 파일럿 성과 공동 검토</li></ul><ul class="lang-en"><li>Channel-specific product planning and Korean, English and Indonesian localization</li><li>Supply schedule coordination among Korean manufacturers, local importers and retailers</li><li>BPOM/BPJPH documentation coordination and joint pilot performance reviews</li></ul><ul class="lang-id"><li>Perencanaan produk per kanal serta lokalisasi dalam bahasa Korea, Inggris, dan Indonesia</li><li>Koordinasi jadwal pasokan antara produsen Korea, importir lokal, dan peritel</li><li>Koordinasi dokumen BPOM/BPJPH dan evaluasi bersama hasil uji coba</li></ul>
+      </article>
+      <article class="card co-card">
+        <div class="co-equal"><span class="lang-ko">동등한 공동 제안 주체</span><span class="lang-en">Equal Co-Proposing Partner</span><span class="lang-id">Mitra Pengusul Setara</span></div>
+        <h3><span class="lang-ko">㈜브라이튼 (Brighten)</span><span class="lang-en">Brighten (BRIGHTEN INTERACTIVE)</span><span class="lang-id">Brighten (BRIGHTEN INTERACTIVE)</span></h3>
+        <p><span class="lang-ko">인터랙티브 콘텐츠와 스마트 솔루션, 다국어 학습 관리 시스템(LMS) 분야의 기업으로, ㈜코러싱 PEF 제품 홍보영상을 제작했습니다.</span><span class="lang-en">A company working in interactive content, smart solutions and a multilingual learning management system (LMS). Brighten produced the promotional video for Corushing's PEF product.</span><span class="lang-id">Perusahaan di bidang konten interaktif, solusi cerdas, dan sistem manajemen pembelajaran (LMS) multibahasa. Brighten memproduksi video promosi produk PEF Corushing.</span></p>
+        <div class="co-role"><span class="co-label"><span class="lang-ko">본 사업에서의 역할 (제안안)</span><span class="lang-en">Proposed Role in This Business</span><span class="lang-id">Usulan Peran dalam Bisnis Ini</span></span><strong><span class="lang-ko">PEF 기술·장비 연계 및 기술 소개</span><span class="lang-en">PEF Technology &amp; Equipment Liaison and Introduction</span><span class="lang-id">Penghubung &amp; Pengenalan Teknologi dan Mesin PEF</span></strong></div>
+        <ul class="lang-ko"><li>㈜코러싱 PEF 기술·장비 연계</li><li>유통사 대상 PEF 기술 소개 및 3D 영상 소개 자료 제공</li><li>장비 공급·설치·교육 지원 범위 및 ㈜코러싱과의 협력 조건: <span class="tbd">[확인 필요]</span></li></ul><ul class="lang-en"><li>Liaison for Corushing PEF technology and equipment</li><li>Introduction of PEF technology and 3D video materials to retailers</li><li>Scope of equipment supply, installation and training support, and terms with Corushing: <span class="tbd">[to be confirmed]</span></li></ul><ul class="lang-id"><li>Penghubung teknologi dan mesin PEF Corushing</li><li>Pengenalan teknologi PEF dan materi video 3D kepada peritel</li><li>Cakupan pasokan mesin, instalasi, pelatihan, serta ketentuan kerja sama dengan Corushing: <span class="tbd">[perlu dikonfirmasi]</span></li></ul>
+      </article>
+      <article class="card co-card">
+        <div class="co-equal"><span class="lang-ko">동등한 공동 제안 주체</span><span class="lang-en">Equal Co-Proposing Partner</span><span class="lang-id">Mitra Pengusul Setara</span></div>
+        <h3><span class="lang-ko">ATE (Aura Tri Estrella)</span><span class="lang-en">ATE (Aura Tri Estrella)</span><span class="lang-id">ATE (Aura Tri Estrella)</span></h3>
+        <p><span class="lang-ko">탁월함, 청렴성, 지속적인 혁신을 핵심 가치로 제시하며, 지속 가능한 발전과 포용적 협업을 지향하는 기업입니다.</span><span class="lang-en">A company built on the values of excellence, integrity and continuous innovation, committed to sustainable development and inclusive collaboration.</span><span class="lang-id">Perusahaan yang mengedepankan keunggulan, integritas, dan inovasi berkelanjutan, serta berorientasi pada pembangunan berkelanjutan dan kolaborasi yang inklusif.</span></p>
+        <div class="co-role"><span class="co-label"><span class="lang-ko">본 사업에서의 역할 (제안안)</span><span class="lang-en">Proposed Role in This Business</span><span class="lang-id">Usulan Peran dalam Bisnis Ini</span></span><strong><span class="lang-ko">공동 사업 참여</span><span class="lang-en">Joint Business Participation</span><span class="lang-id">Partisipasi Bisnis Bersama</span></strong></div>
+        <ul class="lang-ko"><li>본 PEF 유통 사업에서의 구체적인 역할: <span class="tbd">[확인 필요]</span></li><li>Track A·B·C별 참여 범위: <span class="tbd">[확인 필요]</span></li><li>ATE의 업종 및 제공 제품·서비스: <span class="tbd">[확인 필요]</span></li></ul><ul class="lang-en"><li>Specific role in this PEF retail business: <span class="tbd">[to be confirmed]</span></li><li>Scope of participation in Tracks A, B and C: <span class="tbd">[to be confirmed]</span></li><li>ATE's industry and products or services: <span class="tbd">[to be confirmed]</span></li></ul><ul class="lang-id"><li>Peran spesifik dalam bisnis ritel PEF ini: <span class="tbd">[perlu dikonfirmasi]</span></li><li>Cakupan partisipasi dalam Track A, B, dan C: <span class="tbd">[perlu dikonfirmasi]</span></li><li>Bidang usaha serta produk atau layanan ATE: <span class="tbd">[perlu dikonfirmasi]</span></li></ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- SECTION 02: EXECUTIVE SUMMARY -->
+  <section id="summary">
+    <div class="sec-header">
+      <span class="sec-num">02</span>
       <h2>
         <span class="lang-ko">제안 개요 (Executive Summary)</span>
         <span class="lang-en">Executive Summary</span>
@@ -876,21 +990,21 @@
 
     <div class="card">
       <div class="lang-ko">
-        <p>인도네시아 현대 유통(Modern Trade) 시장에서는 <strong>건강한 스낵(저유분·원물 보존)</strong>, <strong>차별화된 K-Food 체험 상품</strong>, <strong>지역 신선 농산물의 고부가가치화</strong>에 대한 소비자 수요가 빠르게 커지고 있습니다. 주식회사 온나무(ONNAMU)는 한국의 40kV급 PEF(펄스 전기장) 양산 가공 기술을 활용해, 인도네시아 현지 유통사의 매장 포맷에 바로 투입할 수 있는 <strong>PEF 비열 가공 프리미엄 식품·음료 공급 모델</strong>을 제안합니다.</p>
+        <p>인도네시아 현대 유통(Modern Trade) 시장에서는 <strong>건강한 스낵(저유분·원물 보존)</strong>, <strong>차별화된 K-Food 체험 상품</strong>, <strong>지역 신선 농산물의 고부가가치화</strong>에 대한 소비자 수요가 빠르게 커지고 있습니다. 주식회사 온나무(ONNAMU), ㈜브라이튼(Brighten), ATE(Aura Tri Estrella)는 동등한 공동 제안 주체로서 한국의 40kV급 PEF(펄스 전기장) 양산 가공 기술을 활용해, 인도네시아 현지 유통사의 매장 포맷에 바로 투입할 수 있는 <strong>PEF 비열 가공 프리미엄 식품·음료 공급 모델</strong>을 공동으로 제안합니다.</p>
         <ul>
           <li><strong>1단계 핵심 제안(식품·음료 완제품 공급)</strong>: Yomart(서부자바 300+ 매장·FRESH·XPRESS)와 K3MART(자보데타벡·반둥 체험형 K-Food 편의점)의 고객층에 맞춘 3~5종 파일럿 SKU를 선정해 시범 판매로 시장성을 검증합니다.</li>
           <li><strong>2단계 확장 옵션(현지 원물 가공·PB 및 전용 설비 연계)</strong>: 파일럿 검증 이후 서부자바·반둥 지역 농산물(감자·커피·과채)의 PEF 가공 PB 상품 공동 개발 및 유통사 자체 센트럴키친·가공 거점 대상 PEF 장비 도입 협업까지 단계적으로 확장할 수 있습니다.</li>
         </ul>
       </div>
       <div class="lang-en">
-        <p>Across Indonesia's modern-trade landscape, consumer demand is accelerating for <strong>healthier snacks (lower oil, preserved nutrients)</strong>, <strong>differentiated K-Food experiences</strong>, and <strong>higher-value local fresh produce</strong>. ONNAMU Co., Ltd. proposes a practical retail supply partnership leveraging Korea's 40kV Pulsed Electric Field (PEF) non-thermal processing technology to deliver ready-to-shelf premium food and beverage SKUs tailored to each retailer's store format.</p>
+        <p>Across Indonesia's modern-trade landscape, consumer demand is accelerating for <strong>healthier snacks (lower oil, preserved nutrients)</strong>, <strong>differentiated K-Food experiences</strong>, and <strong>higher-value local fresh produce</strong>. ONNAMU Co., Ltd., Brighten and ATE (Aura Tri Estrella), as three equal partners, jointly propose a practical retail supply partnership leveraging Korea's 40kV Pulsed Electric Field (PEF) non-thermal processing technology to deliver ready-to-shelf premium food and beverage SKUs tailored to each retailer's store format.</p>
         <ul>
           <li><strong>Phase 1 Core Offer (PEF-Processed Food &amp; Beverage Supply)</strong>: Launch a focused 3–5 SKU pilot matched to store formats such as Yomart (300+ West Java stores, FRESH, XPRESS) and K3MART (Jabodetabek &amp; Bandung experiential K-Food convenience stores) to validate sell-through.</li>
           <li><strong>Phase 2 Optional Expansion (Local PB/OEM &amp; Processing Hub)</strong>: Following pilot validation, co-develop private-label (PB) products using West Java/Bandung local produce (potato, coffee, fruits/vegetables) and evaluate dedicated PEF equipment deployment for the retailer's own commissary or fresh-food hub.</li>
         </ul>
       </div>
       <div class="lang-id">
-        <p>Di pasar ritel modern Indonesia, permintaan konsumen terhadap <strong>camilan lebih sehat (rendah minyak, nutrisi terjaga)</strong>, <strong>produk K-Food berciri khas</strong>, serta <strong>hasil pertanian lokal bernilai tambah</strong> terus bertumbuh. ONNAMU Co., Ltd. mengajukan kemitraan pasokan ritel yang memanfaatkan teknologi pengolahan non-termal Pulsed Electric Field (PEF) 40kV dari Korea untuk menghadirkan lini makanan dan minuman siap jual yang selaras dengan karakteristik tiap format gerai.</p>
+        <p>Di pasar ritel modern Indonesia, permintaan konsumen terhadap <strong>camilan lebih sehat (rendah minyak, nutrisi terjaga)</strong>, <strong>produk K-Food berciri khas</strong>, serta <strong>hasil pertanian lokal bernilai tambah</strong> terus bertumbuh. ONNAMU Co., Ltd., Brighten, dan ATE (Aura Tri Estrella), sebagai tiga mitra setara, bersama-sama mengajukan kemitraan pasokan ritel yang memanfaatkan teknologi pengolahan non-termal Pulsed Electric Field (PEF) 40kV dari Korea untuk menghadirkan lini makanan dan minuman siap jual yang selaras dengan karakteristik tiap format gerai.</p>
         <ul>
           <li><strong>Penawaran Inti Tahap 1 (Pasokan Produk Pangan &amp; Minuman Olahan PEF)</strong>: Memulai uji coba terukur sebanyak 3–5 SKU pilihan untuk format gerai seperti Yomart (300+ gerai Jawa Barat, FRESH, XPRESS) dan K3MART (minimarket gaya hidup K-Food di Jabodetabek &amp; Bandung) guna memvalidasi daya serap pasar.</li>
           <li><strong>Opsi Ekspansi Tahap 2 (Pengembangan PB/OEM Lokal &amp; Fasilitas PEF)</strong>: Setelah validasi uji coba, membuka peluang pengembangan produk merek pribadi (PB) berbahan komoditas lokal Jawa Barat/Bandung (kentang, kopi, buah &amp; sayur) serta kajian penerapan mesin PEF di dapur pusat (central kitchen) mitra ritel.</li>
@@ -902,7 +1016,7 @@
   <!-- SECTION 02: PEF TECHNOLOGY & BENEFITS -->
   <section id="tech">
     <div class="sec-header">
-      <span class="sec-num">02</span>
+      <span class="sec-num">03</span>
       <h2>
         <span class="lang-ko">PEF(펄스 전기장) 비열 가공 기술과 리테일 가치</span>
         <span class="lang-en">PEF Non-Thermal Technology &amp; Retail Value</span>
@@ -1085,7 +1199,7 @@
   <!-- SECTION 03: PRODUCT LINEUP BY RETAIL FORMAT -->
   <section id="lineup">
     <div class="sec-header">
-      <span class="sec-num">03</span>
+      <span class="sec-num">04</span>
       <h2>
         <span class="lang-ko">인도네시아 유통 채널·포맷별 맞춤 상품 제안</span>
         <span class="lang-en">Proposed Product Lineup by Indonesian Retail Format</span>
@@ -1207,9 +1321,9 @@
         <span class="lang-id">Visual Perbandingan Sebelum &amp; Sesudah Pengolahan Non-Termal PEF</span>
       </h3>
       <p style="font-size:0.84rem;color:var(--muted);margin-bottom:4px;">
-        <span class="lang-ko">※ 아래 사진은 ㈜코러싱 브로슈어·기술 자료에 수록된 <strong>글로벌 PEF 산업 활용 참고 사례</strong>이며, 온나무의 확정 완제품 사진이 아닙니다. 인도네시아 공급 대상 각 SKU의 실제 품질·유통기한은 파일럿 시제품 단계에서 별도 검증합니다.</span>
-        <span class="lang-en">※ The images below illustrate <strong>global PEF industry reference comparisons</strong> cited in Corushing Co., Ltd. materials and do not represent ONNAMU's own commercialized SKUs. Actual Indonesia SKU results will be verified during pilot testing.</span>
-        <span class="lang-id">※ Gambar di bawah merupakan <strong>referensi perbandingan industri PEF global</strong> dari materi Corushing Co., Ltd. dan bukan merupakan SKU komersial milik ONNAMU. Hasil aktual setiap SKU untuk pasar Indonesia akan diverifikasi pada tahap uji coba.</span>
+        <span class="lang-ko">※ 아래 사진은 ㈜코러싱 브로슈어·기술 자료에 수록된 <strong>글로벌 PEF 산업 활용 참고 사례</strong>이며, 공동 제안사(온나무·브라이튼·ATE)의 확정 완제품 사진이 아닙니다. 인도네시아 공급 대상 각 SKU의 실제 품질·유통기한은 파일럿 시제품 단계에서 별도 검증합니다.</span>
+        <span class="lang-en">※ The images below illustrate <strong>global PEF industry reference comparisons</strong> cited in Corushing Co., Ltd. materials and do not represent commercialized SKUs of the co-proposing partners (ONNAMU, Brighten and ATE). Actual Indonesia SKU results will be verified during pilot testing.</span>
+        <span class="lang-id">※ Gambar di bawah merupakan <strong>referensi perbandingan industri PEF global</strong> dari materi Corushing Co., Ltd. dan bukan merupakan SKU komersial milik mitra pengusul bersama (ONNAMU, Brighten, dan ATE). Hasil aktual setiap SKU untuk pasar Indonesia akan diverifikasi pada tahap uji coba.</span>
       </p>
       <div class="ref-grid-3">
         <div class="ref-card">
@@ -1260,7 +1374,7 @@
   <!-- SECTION 04: SUPPLY MODEL & ROLES -->
   <section id="supply">
     <div class="sec-header">
-      <span class="sec-num">04</span>
+      <span class="sec-num">05</span>
       <h2>
         <span class="lang-ko">공급 모델 및 주체별 역할 분담</span>
         <span class="lang-en">Supply Model &amp; Role Matrix</span>
@@ -1284,13 +1398,14 @@
       </figcaption>
     </figure>
 
+    <p class="co-supply-intro"><span class="lang-ko"><strong>온나무, 브라이튼, ATE</strong>는 Track A·B·C를 동등한 공동 제안 주체로 함께 추진합니다. Track C의 PEF 장비는 ㈜코러싱의 기술이며, 각 트랙별 세부 역할과 계약 주체는 <span class="tbd">[확인 필요]</span>입니다.</span><span class="lang-en"><strong>ONNAMU, Brighten and ATE</strong> jointly pursue Tracks A, B and C as equal co-proposing partners. The Track C PEF equipment is based on Corushing's technology. Detailed roles and contracting entities for each track: <span class="tbd">[to be confirmed]</span></span><span class="lang-id"><strong>ONNAMU, Brighten, dan ATE</strong> bersama-sama menjalankan Track A, B, dan C sebagai mitra pengusul yang setara. Mesin PEF pada Track C berbasis teknologi Corushing. Peran terperinci dan pihak penandatangan kontrak untuk setiap track: <span class="tbd">[perlu dikonfirmasi]</span></span></p>
     <div class="grid-3" style="margin-bottom:18px;">
       <div class="card">
         <div><span class="tag tag-green">Track A · Immediate Pilot</span></div>
         <h3><span class="lang-ko">한국 완제품 직공급</span><span class="lang-en">Direct Finished-Goods Supply</span><span class="lang-id">Pasokan Produk Jadi dari Korea</span></h3>
-        <p class="lang-ko">한국 내 PEF 가공 파트너에서 생산한 완제품을 온나무가 총괄 코디네이션하여 현지 수입·유통 파트너를 통해 매장에 공급합니다. 초기 설비 투자 없이 빠른 파일럿이 가능합니다.</p>
-        <p class="lang-en">Finished SKUs processed by Korean PEF manufacturing partners are coordinated by ONNAMU and supplied via licensed local import/distribution channels. Enables rapid pilot launch with zero retailer CapEx.</p>
-        <p class="lang-id">Produk jadi hasil pengolahan PEF di Korea dikoordinasikan oleh ONNAMU dan dipasok melalui jalur impor/distribusi berizin di Indonesia. Memungkinkan uji pasar cepat tanpa investasi mesin awal.</p>
+        <p class="lang-ko">한국 내 PEF 가공 파트너에서 생산한 완제품을 온나무·브라이튼·ATE가 동등한 파트너로서 공동으로 조율하여 현지 수입·유통 파트너를 통해 매장에 공급합니다. 초기 설비 투자 없이 빠른 파일럿이 가능합니다.</p>
+        <p class="lang-en">Finished SKUs processed by Korean PEF manufacturing partners are jointly coordinated by ONNAMU, Brighten and ATE as equal partners and supplied via licensed local import/distribution channels. Enables rapid pilot launch with zero retailer CapEx.</p>
+        <p class="lang-id">Produk jadi hasil pengolahan PEF di Korea dikoordinasikan bersama oleh ONNAMU, Brighten, dan ATE sebagai mitra setara dan dipasok melalui jalur impor/distribusi berizin di Indonesia. Memungkinkan uji pasar cepat tanpa investasi mesin awal.</p>
       </div>
       <div class="card">
         <div><span class="tag">Track B · Scale-Up</span></div>
@@ -1326,14 +1441,30 @@
             </td>
           </tr>
           <tr>
-            <td data-label-ko="주체" data-label-en="Party" data-label-id="Pihak"><strong><span class="lang-ko">주식회사 온나무 (ONNAMU)</span><span class="lang-en">ONNAMU Co., Ltd.</span><span class="lang-id">ONNAMU Co., Ltd.</span></strong><br><span style="font-size:0.8rem;color:var(--muted);">(한국–인도네시아 사업 총괄)</span></td>
+            <td data-label-ko="주체" data-label-en="Party" data-label-id="Pihak"><strong><span class="lang-ko">주식회사 온나무 (ONNAMU)</span><span class="lang-en">ONNAMU Co., Ltd.</span><span class="lang-id">ONNAMU Co., Ltd.</span></strong><br><span class="co-table-sub"><span class="lang-ko">동등한 공동 제안 주체</span><span class="lang-en">Equal Co-Proposing Partner</span><span class="lang-id">Mitra Pengusul Setara</span> · <span class="lang-ko">한국–인도네시아 사업 조율 및 상품 현지화</span><span class="lang-en">Korea–Indonesia Coordination &amp; Localization</span><span class="lang-id">Koordinasi Korea–Indonesia &amp; Lokalisasi Produk</span></span></td>
             <td data-label-ko="주요 역할 및 책임 (제안안)" data-label-en="Proposed Roles &amp; Responsibilities" data-label-id="Usulan Peran &amp; Tanggung Jawab">
-              <span class="lang-ko">• 채널별 SKU 기획·현지화(패키징·3개국어 스토리텔링·마케팅 자료)<br>• 한국 제조사–현지 수입사–유통사 간 단일 소통 창구 및 공급 일정 관리<br>• BPOM·BPJPH 인허가 서류 조율 및 파일럿 성과 리뷰 주도</span>
-              <span class="lang-en">• Channel-specific SKU curation, localization &amp; buyer marketing toolkit<br>• Single point of coordination across Korean manufacturer, importer &amp; retailer<br>• Regulatory documentation coordination (BPOM/BPJPH) &amp; pilot KPI reviews</span>
-              <span class="lang-id">• Kurasi SKU sesuai format gerai, lokalisasi kemasan &amp; materi pemasaran<br>• Koordinator utama antara pabrikan Korea, importir &amp; mitra ritel<br>• Koordinasi dokumen regulasi (BPOM/BPJPH) &amp; evaluasi kinerja uji coba</span>
+              <span class="lang-ko">• 채널별 SKU 기획·현지화(패키징·3개국어 스토리텔링·마케팅 자료)<br>• 한국 제조사–현지 수입사–유통사 간 소통 및 공급 일정 조율 (브라이튼·ATE와 공동 수행)<br>• BPOM·BPJPH 인허가 서류 조율 및 파일럿 성과 공동 리뷰</span>
+              <span class="lang-en">• Channel-specific SKU curation, localization &amp; buyer marketing toolkit<br>• Coordination across Korean manufacturer, importer &amp; retailer, jointly with Brighten &amp; ATE<br>• Regulatory documentation coordination (BPOM/BPJPH) &amp; pilot KPI reviews</span>
+              <span class="lang-id">• Kurasi SKU sesuai format gerai, lokalisasi kemasan &amp; materi pemasaran<br>• Koordinasi antara pabrikan Korea, importir &amp; mitra ritel bersama Brighten &amp; ATE<br>• Koordinasi dokumen regulasi (BPOM/BPJPH) &amp; evaluasi kinerja uji coba</span>
             </td>
           </tr>
-          <tr>
+          <tr class="co-supply-row">
+            <td data-label-ko="주체" data-label-en="Party" data-label-id="Pihak"><strong><span class="lang-ko">㈜브라이튼 (Brighten)</span><span class="lang-en">Brighten (BRIGHTEN INTERACTIVE)</span><span class="lang-id">Brighten (BRIGHTEN INTERACTIVE)</span></strong><br><span class="co-table-sub"><span class="lang-ko">동등한 공동 제안 주체</span><span class="lang-en">Equal Co-Proposing Partner</span><span class="lang-id">Mitra Pengusul Setara</span> · <span class="lang-ko">PEF 기술·장비 연계 및 기술 소개</span><span class="lang-en">PEF Technology &amp; Equipment Liaison and Introduction</span><span class="lang-id">Penghubung &amp; Pengenalan Teknologi dan Mesin PEF</span></span></td>
+            <td data-label-ko="주요 역할 및 책임 (제안안)" data-label-en="Proposed Roles &amp; Responsibilities" data-label-id="Usulan Peran &amp; Tanggung Jawab">
+              <span class="lang-ko">• ㈜코러싱 PEF 기술·장비 연계<br>• 유통사 대상 PEF 기술 소개 및 3D 영상 소개 자료 제공<br>• 장비 공급·설치·교육 지원 범위 및 ㈜코러싱과의 협력 조건: <span class="tbd">[확인 필요]</span></span>
+              <span class="lang-en">• Liaison for Corushing PEF technology and equipment<br>• Introduction of PEF technology and 3D video materials to retailers<br>• Scope of equipment supply, installation and training support, and terms with Corushing: <span class="tbd">[to be confirmed]</span></span>
+              <span class="lang-id">• Penghubung teknologi dan mesin PEF Corushing<br>• Pengenalan teknologi PEF dan materi video 3D kepada peritel<br>• Cakupan pasokan mesin, instalasi, pelatihan, serta ketentuan kerja sama dengan Corushing: <span class="tbd">[perlu dikonfirmasi]</span></span>
+            </td>
+          </tr>
+          <tr class="co-supply-row">
+            <td data-label-ko="주체" data-label-en="Party" data-label-id="Pihak"><strong><span class="lang-ko">ATE (Aura Tri Estrella)</span><span class="lang-en">ATE (Aura Tri Estrella)</span><span class="lang-id">ATE (Aura Tri Estrella)</span></strong><br><span class="co-table-sub"><span class="lang-ko">동등한 공동 제안 주체</span><span class="lang-en">Equal Co-Proposing Partner</span><span class="lang-id">Mitra Pengusul Setara</span> · <span class="lang-ko">공동 사업 참여</span><span class="lang-en">Joint Business Participation</span><span class="lang-id">Partisipasi Bisnis Bersama</span></span></td>
+            <td data-label-ko="주요 역할 및 책임 (제안안)" data-label-en="Proposed Roles &amp; Responsibilities" data-label-id="Usulan Peran &amp; Tanggung Jawab">
+              <span class="lang-ko">• 본 PEF 유통 사업에서의 구체적인 역할: <span class="tbd">[확인 필요]</span><br>• Track A·B·C별 참여 범위: <span class="tbd">[확인 필요]</span><br>• ATE의 업종 및 제공 제품·서비스: <span class="tbd">[확인 필요]</span></span>
+              <span class="lang-en">• Specific role in this PEF retail business: <span class="tbd">[to be confirmed]</span><br>• Scope of participation in Tracks A, B and C: <span class="tbd">[to be confirmed]</span><br>• ATE's industry and products or services: <span class="tbd">[to be confirmed]</span></span>
+              <span class="lang-id">• Peran spesifik dalam bisnis ritel PEF ini: <span class="tbd">[perlu dikonfirmasi]</span><br>• Cakupan partisipasi dalam Track A, B, dan C: <span class="tbd">[perlu dikonfirmasi]</span><br>• Bidang usaha serta produk atau layanan ATE: <span class="tbd">[perlu dikonfirmasi]</span></span>
+            </td>
+          </tr>
+<tr>
             <td data-label-ko="주체" data-label-en="Party" data-label-id="Pihak"><strong><span class="lang-ko">인도네시아 유통 파트너</span><span class="lang-en">Indonesian Retail / Distribution Partner</span><span class="lang-id">Mitra Ritel / Distributor Indonesia</span></strong><br><span style="font-size:0.8rem;color:var(--muted);">(Yomart, K3MART 등 바이어)</span></td>
             <td data-label-ko="주요 역할 및 책임 (제안안)" data-label-en="Proposed Roles &amp; Responsibilities" data-label-id="Usulan Peran &amp; Tanggung Jawab">
               <span class="lang-ko">• 타깃 카테고리·가격대 가이드 제시 및 파일럿 테스트 매장 지정<br>• 매장 진열·프로모션 운영 및 POS 판매·재구매 데이터 공유 <span class="tbd">공유 범위 협의</span><br>• (수입 라이선스 보유 시) 통관·현지 물류 협업 또는 지정 수입사 연계</span>
@@ -1349,7 +1480,7 @@
   <!-- SECTION 05: PILOT PLAN -->
   <section id="pilot">
     <div class="sec-header">
-      <span class="sec-num">05</span>
+      <span class="sec-num">06</span>
       <h2>
         <span class="lang-ko">단계별 파일럿 및 확산 계획</span>
         <span class="lang-en">Phased Pilot &amp; Rollout Plan</span>
@@ -1392,7 +1523,7 @@
   <!-- SECTION 06: COMPLIANCE PATH -->
   <section id="compliance">
     <div class="sec-header">
-      <span class="sec-num">06</span>
+      <span class="sec-num">07</span>
       <h2>
         <span class="lang-ko">인도네시아 인허가 및 할랄 컴플라이언스 로드맵</span>
         <span class="lang-en">Indonesia Regulatory &amp; Halal Compliance Path</span>
@@ -1456,7 +1587,7 @@
   <!-- SECTION 07: COMMERCIAL TERMS FRAMEWORK -->
   <section id="terms">
     <div class="sec-header">
-      <span class="sec-num">07</span>
+      <span class="sec-num">08</span>
       <h2>
         <span class="lang-ko">거래 조건 협의 프레임워크 (Commercial Terms Framework)</span>
         <span class="lang-en">Commercial Terms Framework</span>
@@ -1507,7 +1638,7 @@
   <!-- SECTION 08: NEXT STEPS & CONTACT -->
   <section id="next">
     <div class="sec-header">
-      <span class="sec-num">08</span>
+      <span class="sec-num">09</span>
       <h2>
         <span class="lang-ko">추진 절차 및 문의 (Next Steps)</span>
         <span class="lang-en">Next Steps &amp; Contact</span>
@@ -1515,7 +1646,7 @@
       </h2>
     </div>
 
-    <div class="grid-2">
+    <div class="co-next">
       <div class="card">
         <h3><span class="lang-ko">제안 후속 실행 4단계</span><span class="lang-en">4 Immediate Next Steps</span><span class="lang-id">4 Langkah Tindak Lanjut</span></h3>
         <div class="lang-ko">
@@ -1544,46 +1675,46 @@
         </div>
       </div>
 
-      <div class="card">
-        <h3><span class="lang-ko">제안 문의처 (Contact)</span><span class="lang-en">Proposal Contact</span><span class="lang-id">Kontak Proposal</span></h3>
-        <p><strong>ONNAMU Co., Ltd. (주식회사 온나무)</strong></p>
-        <div class="lang-ko">
-          <ul>
-            <li><strong>담당자</strong>: <span class="tbd">담당자 성명 · 직함 입력 필요</span></li>
-            <li><strong>이메일</strong>: <span class="tbd">공식 이메일 입력 필요</span></li>
-            <li><strong>연락처 / WhatsApp</strong>: <span class="tbd">업무용 연락처 입력 필요</span></li>
-            <li><strong>참고 자료</strong>: 40kV PEF-CIA 3D 기술 소개 영상(국문·영문) 별도 제공 가능</li>
-          </ul>
-        </div>
-        <div class="lang-en">
-          <ul>
-            <li><strong>Contact Person</strong>: <span class="tbd">Name &amp; Title TBD</span></li>
-            <li><strong>Email</strong>: <span class="tbd">Official Email TBD</span></li>
-            <li><strong>Phone / WhatsApp</strong>: <span class="tbd">Business Contact TBD</span></li>
-            <li><strong>Supporting Media</strong>: 40kV PEF-CIA 3D technology video (KR/EN) available upon request</li>
-          </ul>
-        </div>
-        <div class="lang-id">
-          <ul>
-            <li><strong>Narahubung</strong>: <span class="tbd">Nama &amp; Jabatan Perlu Diisi</span></li>
-            <li><strong>Email</strong>: <span class="tbd">Email Resmi Perlu Diisi</span></li>
-            <li><strong>Telepon / WhatsApp</strong>: <span class="tbd">Kontak Bisnis Perlu Diisi</span></li>
-            <li><strong>Materi Pendukung</strong>: Video pengenalan teknologi 3D PEF-CIA 40kV (KR/EN) tersedia sesuai permintaan</li>
-          </ul>
-        </div>
-      </div>
     </div>
+
+    <div class="co-contact-head">
+      <h3><span class="lang-ko">공동 제안사 문의처 (Contact)</span><span class="lang-en">Co-Proposing Partners Contact</span><span class="lang-id">Kontak Mitra Pengusul Bersama</span></h3>
+      <p><span class="lang-ko">세 회사 중 어느 곳으로든 문의하실 수 있으며, 모든 문의는 동등한 파트너인 세 회사가 함께 검토합니다.</span><span class="lang-en">You may contact any of the three companies. All inquiries are reviewed together by the three equal partners.</span><span class="lang-id">Anda dapat menghubungi salah satu dari ketiga perusahaan. Semua pertanyaan akan ditinjau bersama oleh ketiga mitra yang setara.</span></p>
+    </div>
+    <div class="co-grid" id="co-contacts">
+      <article class="card co-card co-contact">
+        <div class="co-equal"><span class="lang-ko">동등한 공동 제안 주체</span><span class="lang-en">Equal Co-Proposing Partner</span><span class="lang-id">Mitra Pengusul Setara</span></div>
+        <h4><span class="lang-ko">주식회사 온나무 (ONNAMU)</span><span class="lang-en">ONNAMU Co., Ltd. (주식회사 온나무)</span><span class="lang-id">ONNAMU Co., Ltd. (주식회사 온나무)</span></h4>
+        <dl class="co-contact-list"><div><dt><span class="lang-ko">문의 분야</span><span class="lang-en">Inquiry Topics</span><span class="lang-id">Topik Pertanyaan</span></dt><dd><span class="lang-ko">상품 기획·현지화·한국–인도네시아 공급 조율</span><span class="lang-en">Product planning, localization and Korea–Indonesia supply coordination</span><span class="lang-id">Perencanaan produk, lokalisasi, dan koordinasi pasokan Korea–Indonesia</span></dd></div><div><dt><span class="lang-ko">담당자</span><span class="lang-en">Contact Person</span><span class="lang-id">Narahubung</span></dt><dd><span class="lang-ko"><span class="tbd">[확인 필요]</span></span><span class="lang-en"><span class="tbd">[to be confirmed]</span></span><span class="lang-id"><span class="tbd">[perlu dikonfirmasi]</span></span></dd></div><div><dt><span class="lang-ko">이메일</span><span class="lang-en">Email</span><span class="lang-id">Email</span></dt><dd><span class="lang-ko"><span class="tbd">[확인 필요]</span></span><span class="lang-en"><span class="tbd">[to be confirmed]</span></span><span class="lang-id"><span class="tbd">[perlu dikonfirmasi]</span></span></dd></div><div><dt><span class="lang-ko">연락처 / WhatsApp</span><span class="lang-en">Phone / WhatsApp</span><span class="lang-id">Telepon / WhatsApp</span></dt><dd><span class="lang-ko"><span class="tbd">[확인 필요]</span></span><span class="lang-en"><span class="tbd">[to be confirmed]</span></span><span class="lang-id"><span class="tbd">[perlu dikonfirmasi]</span></span></dd></div></dl>
+      </article>
+      <article class="card co-card co-contact">
+        <div class="co-equal"><span class="lang-ko">동등한 공동 제안 주체</span><span class="lang-en">Equal Co-Proposing Partner</span><span class="lang-id">Mitra Pengusul Setara</span></div>
+        <h4><span class="lang-ko">㈜브라이튼 (Brighten)</span><span class="lang-en">Brighten (BRIGHTEN INTERACTIVE)</span><span class="lang-id">Brighten (BRIGHTEN INTERACTIVE)</span></h4>
+        <dl class="co-contact-list"><div><dt><span class="lang-ko">문의 분야</span><span class="lang-en">Inquiry Topics</span><span class="lang-id">Topik Pertanyaan</span></dt><dd><span class="lang-ko">PEF 기술·장비 및 기술 소개 자료</span><span class="lang-en">PEF technology, equipment and technical introduction materials</span><span class="lang-id">Teknologi dan mesin PEF serta materi pengenalan teknologi</span></dd></div><div><dt><span class="lang-ko">담당자</span><span class="lang-en">Contact Person</span><span class="lang-id">Narahubung</span></dt><dd><span class="lang-ko"><span class="tbd">[확인 필요]</span></span><span class="lang-en"><span class="tbd">[to be confirmed]</span></span><span class="lang-id"><span class="tbd">[perlu dikonfirmasi]</span></span></dd></div><div><dt><span class="lang-ko">이메일</span><span class="lang-en">Email</span><span class="lang-id">Email</span></dt><dd><span class="lang-ko"><span class="tbd">[확인 필요]</span></span><span class="lang-en"><span class="tbd">[to be confirmed]</span></span><span class="lang-id"><span class="tbd">[perlu dikonfirmasi]</span></span></dd></div><div><dt><span class="lang-ko">연락처 / WhatsApp</span><span class="lang-en">Phone / WhatsApp</span><span class="lang-id">Telepon / WhatsApp</span></dt><dd><span class="lang-ko"><span class="tbd">[확인 필요]</span></span><span class="lang-en"><span class="tbd">[to be confirmed]</span></span><span class="lang-id"><span class="tbd">[perlu dikonfirmasi]</span></span></dd></div></dl>
+      </article>
+      <article class="card co-card co-contact">
+        <div class="co-equal"><span class="lang-ko">동등한 공동 제안 주체</span><span class="lang-en">Equal Co-Proposing Partner</span><span class="lang-id">Mitra Pengusul Setara</span></div>
+        <h4><span class="lang-ko">ATE (Aura Tri Estrella)</span><span class="lang-en">ATE (Aura Tri Estrella)</span><span class="lang-id">ATE (Aura Tri Estrella)</span></h4>
+        <dl class="co-contact-list"><div><dt><span class="lang-ko">문의 분야</span><span class="lang-en">Inquiry Topics</span><span class="lang-id">Topik Pertanyaan</span></dt><dd><span class="lang-ko">ATE 담당 문의</span><span class="lang-en">Inquiries for ATE</span><span class="lang-id">Pertanyaan untuk ATE</span></dd></div><div><dt><span class="lang-ko">담당자</span><span class="lang-en">Contact Person</span><span class="lang-id">Narahubung</span></dt><dd><span class="lang-ko"><span class="tbd">[확인 필요]</span></span><span class="lang-en"><span class="tbd">[to be confirmed]</span></span><span class="lang-id"><span class="tbd">[perlu dikonfirmasi]</span></span></dd></div><div><dt><span class="lang-ko">이메일</span><span class="lang-en">Email</span><span class="lang-id">Email</span></dt><dd><span class="lang-ko"><span class="tbd">[확인 필요]</span></span><span class="lang-en"><span class="tbd">[to be confirmed]</span></span><span class="lang-id"><span class="tbd">[perlu dikonfirmasi]</span></span></dd></div><div><dt><span class="lang-ko">연락처 / WhatsApp</span><span class="lang-en">Phone / WhatsApp</span><span class="lang-id">Telepon / WhatsApp</span></dt><dd><span class="lang-ko"><span class="tbd">[확인 필요]</span></span><span class="lang-en"><span class="tbd">[to be confirmed]</span></span><span class="lang-id"><span class="tbd">[perlu dikonfirmasi]</span></span></dd></div></dl>
+      </article>
+    </div>
+    <div class="card co-media"><strong><span class="lang-ko">참고 자료</span><span class="lang-en">Supporting Media</span><span class="lang-id">Materi Pendukung</span></strong>: <span class="lang-ko">브라이튼이 제작한 40kV PEF-CIA 3D 기술 소개 영상(국문·영문) 별도 제공 가능</span><span class="lang-en">40kV PEF-CIA 3D technology video produced by Brighten (KR/EN) available upon request</span><span class="lang-id">Video pengenalan teknologi 3D PEF-CIA 40kV yang diproduksi Brighten (KR/EN) tersedia sesuai permintaan</span></div>
   </section>
 
 </main>
 
 <footer class="footer">
-  <div>
-    <span class="lang-ko">© 2026 ONNAMU Co., Ltd. 본 문서는 인도네시아 유통 파트너 협의용 초안이며, 표기된 미확정 항목은 상호 협의 및 검증을 거쳐 확정됩니다.</span>
-    <span class="lang-en">© 2026 ONNAMU Co., Ltd. Discussion draft for Indonesian retail partners; all TBD items are subject to joint verification and agreement.</span>
-    <span class="lang-id">© 2026 ONNAMU Co., Ltd. Draf pembahasan untuk mitra ritel Indonesia; seluruh poin yang ditandai menunggu verifikasi dan kesepakatan bersama.</span>
+  <div class="co-footer">
+    <div class="co-footer-title"><span class="lang-ko">ONNAMU × Brighten × ATE 공동 제안</span><span class="lang-en">ONNAMU × Brighten × ATE Joint Proposal</span><span class="lang-id">Proposal Bersama ONNAMU × Brighten × ATE</span></div>
+    <div class="co-badges"><span class="co-badge">ONNAMU</span><span class="co-badge">Brighten</span><span class="co-badge">ATE</span></div>
+    <div><span class="lang-ko">동등한 공동 제안 주체</span><span class="lang-en">Equal Co-Proposing Partner</span><span class="lang-id">Mitra Pengusul Setara</span> · <span class="lang-ko">세 회사가 함께 제안합니다.</span><span class="lang-en">Jointly proposed by three companies.</span><span class="lang-id">Diajukan bersama oleh tiga perusahaan.</span></div>
   </div>
-  <div>Draft v1.1 · 2026-12-30</div>
+  <div>
+    <span class="lang-ko">© 2026 ONNAMU · Brighten · ATE. 본 문서는 인도네시아 유통 파트너 협의용 초안이며, 표기된 미확정 항목은 상호 협의 및 검증을 거쳐 확정됩니다.</span>
+    <span class="lang-en">© 2026 ONNAMU · Brighten · ATE. Discussion draft for Indonesian retail partners; all TBD items are subject to joint verification and agreement.</span>
+    <span class="lang-id">© 2026 ONNAMU · Brighten · ATE. Draf pembahasan untuk mitra ritel Indonesia; seluruh poin yang ditandai menunggu verifikasi dan kesepakatan bersama.</span>
+  </div>
+  <div>Draft v1.3 · 2026-12-30</div>
 </footer>
 
 <script>
